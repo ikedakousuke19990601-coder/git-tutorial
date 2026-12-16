@@ -5,3 +5,5 @@ Gitの練習用リポジトリです。
 - feature-A
 
 - fix-8
+
+- feature-C
