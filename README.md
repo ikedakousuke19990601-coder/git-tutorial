@@ -4,6 +4,6 @@ Gitの練習用リポジトリです。
 コミット2回
 - feature-A
 
-- fix-B
+- fix-8
 
 - feature-C
