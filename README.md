@@ -7,3 +7,5 @@ Gitの練習用リポジトリです。
 - fix-B
 
 - feature-C
+
+- feature-D clone
